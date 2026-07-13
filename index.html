@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Invitación</title><style>
+body{margin:0;font-family:Arial;background:#111;color:#fff;display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden}
+#q{display:none;text-align:center}button{padding:12px 24px;margin:10px;font-size:20px}#no{position:relative}
+canvas{position:fixed;inset:0;pointer-events:none}
+</style></head><body>
+<video id='v' controls autoplay style='max-width:95%;max-height:95%'><source src='Love.mp4' type='video/mp4'></video>
+<div id='q'><h1>¿Quieres ir a ver Spider‑Man conmigo? 🕷️❤️</h1><button id='yes'>💖 Sí</button><button id='no'>🙈 No</button><p id='m'></p><canvas id='c'></canvas></div>
+<script src='https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js'></script>
+<script>
+v.onended=()=>{v.style.display='none';q.style.display='block';}
+no.onmouseover=()=>{no.style.position='absolute';no.style.left=Math.random()*(innerWidth-120)+'px';no.style.top=Math.random()*(innerHeight-60)+'px';}
+yes.onclick=()=>{confetti({particleCount:250,spread:100});m.innerHTML='❤️ ¡Sabía que dirías que sí! ¡Tenemos una cita para ver Spider‑Man!';}
+</script></body></html>
